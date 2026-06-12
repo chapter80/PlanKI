@@ -1,0 +1,9 @@
+<svg width="120" height="120" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="PlanKI Icon">
+  <!-- Icon solo: für Favicon, Profilbilder, Slides -->
+  <rect width="120" height="120" rx="28" fill="#ffffff"/>
+  <rect x="20" y="72" width="14" height="28" rx="4" fill="#a1a1a6"/>
+  <rect x="41" y="56" width="14" height="44" rx="4" fill="#6e6e73"/>
+  <rect x="62" y="40" width="14" height="60" rx="4" fill="#1d1d1f"/>
+  <rect x="83" y="24" width="14" height="76" rx="4" fill="#0071e3"/>
+  <path d="M90 8 l4 9 9 4 -9 4 -4 9 -4 -9 -9 -4 9 -4 z" fill="#0071e3"/>
+</svg>

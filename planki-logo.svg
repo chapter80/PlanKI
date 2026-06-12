@@ -1,0 +1,11 @@
+<svg width="420" height="120" viewBox="0 0 420 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="PlanKI – Die nächste Leistungsphase">
+  <!-- Bildmarke: Leistungsphasen-Balken + Funke -->
+  <rect x="14" y="66" width="12" height="24" rx="3" fill="#a1a1a6"/>
+  <rect x="32" y="52" width="12" height="38" rx="3" fill="#6e6e73"/>
+  <rect x="50" y="38" width="12" height="52" rx="3" fill="#1d1d1f"/>
+  <rect x="68" y="24" width="12" height="66" rx="3" fill="#0071e3"/>
+  <path d="M74 12 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3 z" fill="#0071e3"/>
+  <!-- Wortmarke -->
+  <text x="104" y="74" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif" font-size="44" font-weight="700" fill="#1d1d1f" letter-spacing="-1">Plan<tspan fill="#0071e3">KI</tspan></text>
+  <text x="106" y="98" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif" font-size="15" fill="#6e6e73">Die nächste Leistungsphase.</text>
+</svg>
